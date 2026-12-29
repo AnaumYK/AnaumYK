@@ -7,7 +7,7 @@
 
 ---
 
-First-year B.Tech Computer Science & Engineering student at **Vishwakarma University**, interested in **Artificial Intelligence, Cybersecurity, Quantitative Analytics and emerging technologies**. I'm building strong computational foundations through coursework and self-driven exploration.
+Pursuing B.Tech. in Computer Science & Engineering. Fascinated by intelligent systems, computational problem-solving, and the evolving fields of **AI, Cybersecurity, and Quantitative Analytics**. Building technical depth through continuous learning and exploration.
 
 ### 🚀 What I'm Exploring
 
